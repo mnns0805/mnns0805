@@ -1,16 +1,16 @@
-## Hi there 👋
+## 안녕하세요, 게임 클라이언트 개발자 김명현입니다 👋
 
-<!--
-**mnns0805/mnns0805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🧩 **구조 설계**를 먼저 잡고 기능을 쌓습니다.
+- 📖 복잡한 로직도 단순한 흐름으로 풀어 **읽기 쉬운 코드**를 씁니다.
+- 🎨 **3D 모델러 출신**이라 아트 파이프라인을 이해합니다.
 
-Here are some ideas to get you started:
+### 🛠 사용 기술
+`Unreal Engine 5` `C` `C++` `Blueprint` `GAS` `Dedicated Server` `Listen Server` `EOS` `Motion Matching` `Contextual Animation` `Behavior Tree` `MVVM` `Maya` `3ds Max` `ZBrush` `Blender` `Marvelous Designer` `Substance Painter` `Marmoset Toolbag` `Photoshop` `Git` `Jira` `Notion` `Slack` `Discord` `Miro`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 대표 프로젝트
+- **Nemesis** · 2인 4팀 PvPvE 배틀로얄 하이퍼 TPS (데디케이티드 서버)
+  - [코드 저장소](https://github.com/mnns0805/Nemesis-UE5-Portfolio) · [시연 영상](https://youtu.be/DPcZ9fmNfzI) · [상세 문서](https://app.notion.com/p/Nemesis-Goddess-d7583087f05f824782ec817cbfe7af19)
+
+### 🔗 링크
+- 📚 [전체 포트폴리오 (노션)](https://app.notion.com/p/43883087f05f81408d51c7175e4011c7)
+- ✍ [명명이의 장인일지 (블로그)](https://dreamtown0805.tistory.com/)
