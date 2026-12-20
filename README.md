@@ -10,7 +10,9 @@
 
 ### 🚀 대표 프로젝트
 - **Nemesis** · 2인 4팀 PvPvE 배틀로얄 하이퍼 TPS (데디케이티드 서버)
-  - [코드 저장소](https://github.com/mnns0805/Nemesis-UE5-Portfolio) · [시연 영상](https://youtu.be/DPcZ9fmNfzI) · [상세 문서](https://app.notion.com/p/Nemesis-Goddess-d7583087f05f824782ec817cbfe7af19)
+  - [코드 저장소](https://github.com/mnns0805/Nemesis-UE5-Portfolio)
+  - [시연 영상](https://youtu.be/DPcZ9fmNfzI)
+  - [상세 문서](https://app.notion.com/p/Nemesis-Goddess-d7583087f05f824782ec817cbfe7af19)
 
 ### 🔗 연락처 · 링크
 - 📧 mnns0805@naver.com
