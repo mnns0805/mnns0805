@@ -16,3 +16,4 @@
 - 📧 mnns0805@naver.com
 - 📚 [전체 포트폴리오 (노션)](https://app.notion.com/p/43883087f05f81408d51c7175e4011c7)
 - ✍ [명명이의 장인일지 (블로그)](https://dreamtown0805.tistory.com/)
+- 🎨 [이전 직무 포트폴리오](https://drive.google.com/file/d/1YkzC0cAi7sI3JrBTR06O2CVhlyeFdNx4/view?usp=drive_link)
