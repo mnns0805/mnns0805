@@ -9,7 +9,7 @@
 `Unreal Engine 5` `C` `C++` `Blueprint` `GAS` `Dedicated Server` `Listen Server` `EOS` `Motion Matching` `Contextual Animation` `Behavior Tree` `MVVM` `Maya` `3ds Max` `ZBrush` `Blender` `Marvelous Designer` `Substance Painter` `Marmoset Toolbag` `Photoshop` `Git` `Jira` `Notion` `Slack` `Discord` `Miro`
 
 ### 🚀 대표 프로젝트
-- **Nemesis** · 2인 4팀 PvPvE 배틀로얄 하이퍼 TPS (데디케이티드 서버)
+- **Nemesis:Goddess:** 2인 4팀 PvPvE 배틀로얄 하이퍼 TPS (데디케이티드 서버)
   - [코드 저장소](https://github.com/mnns0805/Nemesis-UE5-Portfolio)
   - [시연 영상](https://youtu.be/DPcZ9fmNfzI)
   - [상세 문서](https://app.notion.com/p/Nemesis-Goddess-d7583087f05f824782ec817cbfe7af19)
