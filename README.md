@@ -12,6 +12,7 @@
 - **Nemesis** · 2인 4팀 PvPvE 배틀로얄 하이퍼 TPS (데디케이티드 서버)
   - [코드 저장소](https://github.com/mnns0805/Nemesis-UE5-Portfolio) · [시연 영상](https://youtu.be/DPcZ9fmNfzI) · [상세 문서](https://app.notion.com/p/Nemesis-Goddess-d7583087f05f824782ec817cbfe7af19)
 
-### 🔗 링크
+### 🔗 연락처 · 링크
+- 📧 mnns0805@naver.com
 - 📚 [전체 포트폴리오 (노션)](https://app.notion.com/p/43883087f05f81408d51c7175e4011c7)
 - ✍ [명명이의 장인일지 (블로그)](https://dreamtown0805.tistory.com/)
